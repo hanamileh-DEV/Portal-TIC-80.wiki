@@ -1,0 +1,10 @@
+# Portal TIC-80
+Welcome to the wiki page of the Portal TIC-80 project. Here you can find a description of the game, details about the basic mechanics and other information
+
+### Project Description
+Portal is a game written for the fantasy console TIC-80. It is based on the UniTIC 3D engine, which has been modified to achieve the highest performance. This game was inspired by the Portal and Portal 2 games from valve, and was made in the most appropriate style. The main mechanics of this game are portals that can be installed on white panels. Through these portals, the player and any objects can pass through as through a doorway. These portals can be installed using a portal cannon, which the player will receive as the game progresses. The player will also encounter various other mechanics, which are described in more detail here.
+
+### Community
+* UniTIC 3D engine: [coming soon]
+* game on the TIC-80: [coming soon]
+* Discord server: [coming soon]
