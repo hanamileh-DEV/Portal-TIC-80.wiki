@@ -15,5 +15,5 @@ Portal is a game written for the fantasy console [TIC-80](https://tic80.com/). I
 
 ### Community
 * UniTIC 3D engine: https://github.com/hanamileh-DEV/Unitic_3D_engine
-* game on the TIC-80: [coming soon]
+* game on the TIC-80: https://tic80.com/play?cart=3538
 * Discord server: https://discord.gg/dQxvGRkaYQ
