@@ -12,6 +12,7 @@ Portal is a game written for the fantasy console [TIC-80](https://tic80.com/). I
 * [Description of the main game mechanics](https://github.com/hanamileh-DEV/Portal-TIC-80/wiki/Game-mechanics)
 * Game levels
 * Level Editor
+* [Development story](https://github.com/hanamileh-DEV/Portal-TIC-80/wiki/Development-Story)
 
 ### Community
 * UniTIC 3D engine: https://github.com/hanamileh-DEV/Unitic_3D_engine
